@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor Hexadecimal-Binário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Conversor Hexadecimal-Binário</h1>
+        <p class="description">Converta valores entre representações hexadecimal e binária de forma rápida e fácil.</p>
+        
+        <div class="converter">
+            <div class="input-group">
+                <label for="conversionType">Tipo de Conversão</label>
+                <select id="conversionType">
+                    <option value="hexToBin">Hexadecimal para Binário</option>
+                    <option value="binToHex">Binário para Hexadecimal</option>
+                </select>
+            </div>
+            
+            <div class="input-group">
+                <label for="inputValue" id="inputLabel">Valor Hexadecimal</label>
+                <input type="text" id="inputValue" placeholder="Ex: A1 ou 0xA1">
+            </div>
+            
+            <button id="convertBtn">Converter</button>
+            
+            <div class="result">
+                <h3>Resultado</h3>
+                <div id="resultContent" class="result-content">-</div>
+            </div>
+            
+            <div id="errorMessage" class="error"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
